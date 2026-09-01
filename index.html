@@ -1036,9 +1036,44 @@
       gap: 10px;
     }
 
+    .results-awards-download {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: linear-gradient(135deg, #6d46c7, #a855f7, #ec4899);
+      background-size: 200% 200%;
+      color: #fff;
+      border-color: rgba(109, 70, 199, 0.55);
+      box-shadow: 0 8px 30px rgba(109, 70, 199, 0.28);
+    }
+
+    .results-awards-download:hover {
+      transform: translateY(-4px) scale(1.02);
+      box-shadow: 0 16px 46px rgba(109, 70, 199, 0.4);
+    }
+
     .results-link-note {
       color: #77695f;
       font-size: 0.78rem;
+    }
+
+    .results-contact-note {
+      margin-top: 16px;
+      color: #665950;
+      font-size: 0.86rem;
+      line-height: 1.55;
+    }
+
+    .results-contact-note a {
+      color: #6d46c7;
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .results-contact-note a:hover {
+      color: #ec4899;
     }
 
     .results-aside h3 {
@@ -1116,8 +1151,10 @@
       .results-main, .results-aside { padding: 26px 22px; }
       .results-panel h2 { font-size: 2rem; }
       .results-actions { align-items: stretch; flex-direction: column; }
-      .results-download { width: 100%; text-align: center; }
+      .results-download,
+      .results-awards-download { width: 100%; text-align: center; }
       .results-link-note { text-align: center; }
+      .results-contact-note { text-align: center; }
     }
 
     @media (max-width: 480px) {
@@ -1201,8 +1238,22 @@
           >
             📄 Скачать итоговый протокол <span aria-hidden="true">↗</span>
           </a>
+          <a
+            href="https://cloud.mail.ru/public/dYZ7/tTEVARQk5"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn results-awards-download"
+            aria-label="Открыть наградные документы в новой вкладке"
+          >
+            🏆 Скачать наградные документы <span aria-hidden="true">↗</span>
+          </a>
           <span class="results-link-note">Ссылка откроется в новой вкладке</span>
         </div>
+
+        <p class="results-contact-note">
+          Если у вас возникли вопросы, обратитесь в оргкомитет по адресу
+          <a href="mailto:info-center.megafest@mail.ru">info-center.megafest@mail.ru</a>.
+        </p>
       </div>
 
       <aside class="results-aside" aria-label="Обращение оргкомитета и важные даты">
@@ -1213,7 +1264,7 @@
 
         <div class="award-date">
           <span class="label">Наградные документы</span>
-          <strong>Будут доступны для скачивания с 1 сентября 2026 года</strong>
+          <strong>Доступны для скачивания</strong>
         </div>
 
         <div class="mail-notice">
